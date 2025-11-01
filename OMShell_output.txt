@@ -1,0 +1,117 @@
+OMShell 1.1 Copyright Open Source Modelica Consortium (OSMC) 2002-2025
+Distributed under OMSC-PL and GPL, see www.openmodelica.org
+
+Connected to OpenModelica v1.25.4 (64-bit)
+To get help on using OMShell and OpenModelica, type "help()" and press enter.
+
+>> simulate(tanque, stopTime=200)
+plot(h)
+
+Error occurred building AST
+Syntax Error
+[<interactive>:1:0-1:7:writable] Error: Parser error: Unexpected token near: simulate (IDENT)
+
+>>  x := 1:12
+{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12}
+>> loadFile("C:/Users/pedro/Desktop/CyberFisicos/tanque.mo")
+true
+
+>> simulate(tanque, stopTime=200)
+record SimulationResult
+    resultFile = "C:/Users/pedro/AppData/Local/Temp/OpenModelica/tanque_res.mat",
+    simulationOptions = "startTime = 0.0, stopTime = 200.0, numberOfIntervals = 500, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'tanque', options = '', outputFormat = 'mat', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0172774,
+    timeBackend = 0.0513533,
+    timeSimCode = 0.0119075,
+    timeTemplates = 0.1819578,
+    timeCompile = 61.4272933,
+    timeSimulation = 2.3746142,
+    timeTotal = 64.0664825
+end SimulationResult;
+"Warning: Assuming fixed start value for the following 1 variables:
+         h:VARIABLE(start = h0 fixed = true )  type: Real
+"
+>> plot(h)
+true
+
+>> loadFile("C:/Users/pedro/Desktop/CyberFisicos/tanque.mo")
+true
+
+>> simulate(tanque, stopTime=200)
+record SimulationResult
+    resultFile = "C:/Users/pedro/AppData/Local/Temp/OpenModelica/tanque_res.mat",
+    simulationOptions = "startTime = 0.0, stopTime = 200.0, numberOfIntervals = 500, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'tanque', options = '', outputFormat = 'mat', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0055737,
+    timeBackend = 0.0103312,
+    timeSimCode = 0.0027048,
+    timeTemplates = 0.0886896,
+    timeCompile = 29.2544955,
+    timeSimulation = 1.0705337,
+    timeTotal = 30.4332496
+end SimulationResult;
+"Warning: Assuming fixed start value for the following 1 variables:
+         h:VARIABLE(start = h0 fixed = true )  type: Real
+"
+>> plot(h)
+true
+
+>> loadFile("C:/Users/pedro/Desktop/CyberFisicos/SegundoOrdenMasaResorte.mo")
+true
+
+>> simulate(SegundoOrdenMasaResorte, stopTime=20)
+record SimulationResult
+    resultFile = "C:/Users/pedro/AppData/Local/Temp/OpenModelica/SegundoOrdenMasaResorte_res.mat",
+    simulationOptions = "startTime = 0.0, stopTime = 20.0, numberOfIntervals = 500, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'SegundoOrdenMasaResorte', options = '', outputFormat = 'mat', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0104509,
+    timeBackend = 0.0227981,
+    timeSimCode = 0.0052186,
+    timeTemplates = 0.1250016,
+    timeCompile = 39.2736211,
+    timeSimulation = 1.106607,
+    timeTotal = 40.5447795
+end SimulationResult;
+"Warning: Assuming fixed start value for the following 2 variables:
+         x:VARIABLE(start = 0.0 fixed = true )  type: Real
+         v:VARIABLE(start = 0.0 fixed = true )  type: Real
+"
+>> plot(h)
+true
+
+>> plot(x)
+true
+
+>> loadFile("C:/Users/pedro/Desktop/CyberFisicos/SegundoOrdenMasaResorte.mo")
+true
+
+>> simulate(SegundoOrdenMasaResorte, stopTime=20)
+record SimulationResult
+    resultFile = "C:/Users/pedro/AppData/Local/Temp/OpenModelica/SegundoOrdenMasaResorte_res.mat",
+    simulationOptions = "startTime = 0.0, stopTime = 20.0, numberOfIntervals = 500, tolerance = 1e-6, method = 'dassl', fileNamePrefix = 'SegundoOrdenMasaResorte', options = '', outputFormat = 'mat', variableFilter = '.*', cflags = '', simflags = ''",
+    messages = "LOG_SUCCESS       | info    | The initialization finished successfully without homotopy method.
+LOG_SUCCESS       | info    | The simulation finished successfully.
+",
+    timeFrontend = 0.0039563,
+    timeBackend = 0.0289303,
+    timeSimCode = 0.0032312,
+    timeTemplates = 0.0598223,
+    timeCompile = 26.2860937,
+    timeSimulation = 1.0018295,
+    timeTotal = 27.3848773
+end SimulationResult;
+"Warning: Assuming fixed start value for the following 2 variables:
+         x:VARIABLE(start = 0.0 fixed = true )  type: Real
+         v:VARIABLE(start = 0.0 fixed = true )  type: Real
+"
+>> plot(x)
+true
+
+>> 
